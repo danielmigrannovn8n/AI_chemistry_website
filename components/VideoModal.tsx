@@ -32,6 +32,7 @@ export default function VideoModal({ isOpen, onClose, videoSrc }: { isOpen: bool
             className="relative w-full max-w-5xl rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-black"
           >
             <button 
+              aria-label="Закрыть видео"
               onClick={onClose}
               className="absolute top-4 right-4 z-10 w-10 h-10 bg-black/50 text-white rounded-full flex items-center justify-center hover:bg-white/20 transition-colors"
             >

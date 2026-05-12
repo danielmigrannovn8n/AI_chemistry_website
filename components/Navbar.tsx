@@ -25,7 +25,7 @@ export default function Navbar() {
       <nav className="fixed top-4 left-0 right-0 px-4 sm:px-8 lg:px-16 z-50 flex items-center justify-between pointer-events-none">
         <div className="flex items-center gap-2 sm:gap-4 pointer-events-auto">
           {pathname !== '/' ? (
-            <button onClick={() => router.back()} className="w-10 h-10 sm:w-12 sm:h-12 bg-white/60 backdrop-blur-md border border-white/50 rounded-full flex items-center justify-center hover:bg-white/80 transition-colors shadow-lg" title="Назад">
+            <button aria-label="Назад" onClick={() => router.back()} className="w-10 h-10 sm:w-12 sm:h-12 bg-white/60 backdrop-blur-md border border-white/50 rounded-full flex items-center justify-center hover:bg-white/80 transition-colors shadow-lg" title="Назад">
               <svg className="w-4 h-4 sm:w-5 sm:h-5 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 19l-7-7 7-7"></path></svg>
             </button>
           ) : (
@@ -35,6 +35,7 @@ export default function Navbar() {
           )}
 
           <button 
+            aria-label="Открыть меню"
             onClick={() => setIsMobileMenuOpen(true)}
             className="lg:hidden w-10 h-10 sm:w-12 sm:h-12 bg-white/60 backdrop-blur-md border border-white/50 rounded-full flex flex-col items-center justify-center gap-1 hover:bg-white/80 transition-colors shadow-lg"
           >
@@ -80,6 +81,7 @@ export default function Navbar() {
             className="fixed inset-0 z-[60] flex flex-col bg-white/95 backdrop-blur-2xl px-6 py-20 lg:hidden"
           >
             <button 
+              aria-label="Закрыть меню"
               onClick={closeMenu}
               className="absolute top-6 right-6 w-12 h-12 bg-black/5 rounded-full flex items-center justify-center hover:bg-black/10 transition-colors"
             >
