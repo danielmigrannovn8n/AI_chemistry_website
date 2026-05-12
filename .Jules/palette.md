@@ -1,0 +1,3 @@
+## 2025-02-14 - Icon-only button accessibility
+**Learning:** Found that multiple core navigation components (Navbar, VideoModal) use icon-only buttons (`<svg>` inside `<button>`) without explicit text content or ARIA labels. This makes navigation significantly harder for screen reader users as the buttons are announced simply as "button" with no context.
+**Action:** Always ensure that icon-only buttons include an `aria-label` attribute (or visually hidden text) to describe the button's action for assistive technologies. Applied this pattern to all icon-only buttons across the Navbar and VideoModal components.
